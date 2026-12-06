@@ -1,3 +1,7 @@
+Project status: Archived
+
+This project is no longer actively maintained. The source code and documentation remain available for educational and reference purposes.
+
 # 🧬 DNA-RNA-Polypeptide Tool
 
 A tool that encodes English words into DNA sequences and translates them into RNA and amino acid chains using one-letter amino acid codes. Includes a graphical user interface (GUI) built with Qt6 for visualizing sequences and highlighting embedded words.
